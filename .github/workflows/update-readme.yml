@@ -12,7 +12,7 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Recent blog posts
         uses: gautamkrishnar/blog-post-workflow@v1
@@ -20,6 +20,9 @@ jobs:
           feed_list: "https://veldakiara.com/blog/feed/"
           comment_tag_name: "BLOG-POST-LIST"
           max_post_count: 5
+          # most posts in the blog feed have no pubDate, so skip date checks and keep feed order
+          disable_item_validation: true
+          disable_sort: true
 
       - name: Recent newsletter issues
         uses: gautamkrishnar/blog-post-workflow@v1
