@@ -35,6 +35,11 @@ Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Softw
 ### [Recent Newsletter Issues](https://newsletter.veldakiara.com/archive/)
 
 <!-- NEWSLETTER-LIST:START -->
+- [TSBT79: Threshold and Bytes](https://newsletter.veldakiara.com/archive/tsbt79-threshold-and-bytes/)
+- [TSBT78: Tech Bytes And Hogwarts](https://newsletter.veldakiara.com/archive/tsbt78-tech-bytes-and-hogwarts/)
+- [TSBT77: May Your Tokens Never Run Dry](https://newsletter.veldakiara.com/archive/tsbt77-may-your-tokens-never-run-dry/)
+- [TSBT76:Under the Hood, Between the Lines &amp; Out of the Loop](https://newsletter.veldakiara.com/archive/tsbt76under-the-hood-between-the-lines-out-of-the/)
+- [TSBT75: Agents, Architecture &amp; Adult Supervision](https://newsletter.veldakiara.com/archive/tsbt75-agents-architecture-adult-supervision/)
 <!-- NEWSLETTER-LIST:END -->
 
 ### GitHub Stats
