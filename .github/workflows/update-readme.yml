@@ -1,0 +1,29 @@
+name: Update README with latest posts
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # every day at 06:00 UTC
+  workflow_dispatch: # run manually from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Recent blog posts
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://veldakiara.com/blog/feed/"
+          comment_tag_name: "BLOG-POST-LIST"
+          max_post_count: 5
+
+      - name: Recent newsletter issues
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://newsletter.veldakiara.com/rss/"
+          comment_tag_name: "NEWSLETTER-LIST"
+          max_post_count: 5
