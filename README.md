@@ -25,6 +25,11 @@ Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Softw
 ### [Recent Blog Posts](https://veldakiara.com/blog/)
 
 <!-- BLOG-POST-LIST:START -->
+- [How CPython Compiles and Runs Python Code](https://veldakiara.com/blog/how-cpython-compiles-and-runs-python-code/)
+- [How CPython Processes Python Source Code](https://veldakiara.com/blog/how-cpython-processes-python-source-code/)
+- [United Nations Open Source Week 2026](https://veldakiara.com/blog/UNOSW/)
+- [DjangoConUS 2024: From Wish to Tradition](https://veldakiara.com/blog/djangoconus-2024-from-wish-to-tradition/)
+- [PyCon Ireland 2024](https://veldakiara.com/blog/pycon-ireland-2024/)
 <!-- BLOG-POST-LIST:END -->
 
 ### [Recent Newsletter Issues](https://newsletter.veldakiara.com/archive/)
