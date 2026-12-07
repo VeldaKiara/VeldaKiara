@@ -1,28 +1,40 @@
-## Velda Kiara (she/her)
+# Velda Kiara (she/her)
 
-Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Software Engineer at [REVSYS](https://github.com/revsys), Vice President of [DEFNA](https://github.com/DEFNA), [Django Debug Toolbar](https://github.com/django-commons/django-debug-toolbar) Maintainer, 💜, ✨, 🤖.
+**AI/ML Engineer · Senior Software Engineer · Open Source Maintainer**
+
+I love building things with Python and Django, especially AI tools that make a positive difference. I enjoy the whole journey, from experimenting with ideas to getting them into production.
+
+I'm a Senior Software Engineer at [REVSYS](https://github.com/revsys), a [Django Debug Toolbar](https://github.com/django-commons/django-debug-toolbar) maintainer, Vice President of [DEFNA](https://github.com/DEFNA), a [Microsoft MVP](https://mvp.microsoft.com/en-US/MVP/profile/ec0f9a73-8516-4645-bd68-c087c5a7032e) for Python and Web Development and a [PSF Fellow](https://www.python.org/psf/fellows/).
+
+Big on open source, community and all things purple. 💜 ✨ 🤖
+
+**Find me around the internet:**
+
+🌐 [My website](https://veldakiara.com/)  
+✍️ [My blog](https://veldakiara.com/blog/)  
+📰 [The Storyteller's Byte Tales newsletter](https://newsletter.veldakiara.com/archive/)  
+
+📫 Fancy a chat? Say hello through my [contact form](https://veldakiara.com/#contact) or find me on [Mastodon](https://mastodon.social/@veldakiara) · [Bluesky](https://bsky.app/profile/veldakiara.bsky.social) · [LinkedIn](https://www.linkedin.com/in/veldakiara/) · [X](https://x.com/VeldaKiara).
+
+## What I do
+
+- 🤖 **AI/ML engineering:** I enjoy building AI-powered tools with Python and Django, especially when they can make a positive difference.
+- 🏗️ **Software engineering:** I'm a Senior Software Engineer who loves building reliable backend systems, APIs and data pipelines. I also enjoy the DevOps side of things, making sure everything runs smoothly.
+- 🌍 **Open source:** I'm a big believer in giving back to the community. I maintain Django Debug Toolbar and help organise DjangoCon US as Vice President of DEFNA.
+
+**My tech toolkit:** Python · Django · AI tooling · APIs · Data pipelines · DevOps · CI/CD
+
+💬 Always happy to chat about AI/ML, Python, Django, DevOps and open source.
+
+💜 Fun fact: I have a soft spot for all things purple!
+## Open Source
+
+- 🐞 [Django Debug Toolbar](https://github.com/django-commons/django-debug-toolbar): Maintainer, through [Django Commons](https://github.com/django-commons)
+- 🦄 [DEFNA](https://defna.org) (Django Events Foundation North America): Vice President, helping run [DjangoCon US](https://djangocon.us)
+- 🐍 [Python Software Foundation](https://www.python.org/psf/fellows/): Fellow
 
 
-🌐 [veldakiara.com](https://veldakiara.com/) <br>
-✍️ [Blog](https://veldakiara.com/blog/) <br>
-📰 [The Storyteller's Byte Tales newsletter](https://newsletter.veldakiara.com/archive/) <br>
-📫 Say hello via my [contact form](https://veldakiara.com/#contact) or find me on [Mastodon](https://mastodon.social/@veldakiara) · [Bluesky](https://bsky.app/profile/veldakiara.bsky.social) · [LinkedIn](https://www.linkedin.com/in/veldakiara/) · [X](https://x.com/VeldaKiara)
-
-### About me
-
-- 🔭 I'm building and deploying AI tools with Django and Python, which means a lot of DevOps pipelines
-- 💬 Ask me about AI, Python, Django and DevOps
-- ⚡ Fun fact: I love purple
-
-### Open Source
-
-- 🐞 [Django Debug Toolbar](https://github.com/django-commons/django-debug-toolbar) — Maintainer
-- 🦄 [DEFNA](https://defna.org) (Django Events Foundation North America) — Vice President, helping run [DjangoCon US](https://djangocon.us)
-<!-- Add more projects here, e.g.:
-- 🛠️ [project-name](https://github.com/VeldaKiara/project-name) — short description
--->
-
-### [Recent Blog Posts](https://veldakiara.com/blog/)
+## [Recent Blog Posts](https://veldakiara.com/blog/)
 
 <!-- BLOG-POST-LIST:START -->
 - [How CPython Compiles and Runs Python Code](https://veldakiara.com/blog/how-cpython-compiles-and-runs-python-code/)
@@ -32,7 +44,7 @@ Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Softw
 - [PyCon Ireland 2024](https://veldakiara.com/blog/pycon-ireland-2024/)
 <!-- BLOG-POST-LIST:END -->
 
-### [Recent Newsletter Issues](https://newsletter.veldakiara.com/archive/)
+## [Recent Newsletter Issues](https://newsletter.veldakiara.com/archive/)
 
 <!-- NEWSLETTER-LIST:START -->
 - [TSBT79: Threshold and Bytes](https://newsletter.veldakiara.com/archive/tsbt79-threshold-and-bytes/)
@@ -42,7 +54,7 @@ Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Softw
 - [TSBT75: Agents, Architecture &amp; Adult Supervision](https://newsletter.veldakiara.com/archive/tsbt75-agents-architecture-adult-supervision/)
 <!-- NEWSLETTER-LIST:END -->
 
-### GitHub Stats
+## GitHub Stats
 
 <a href="https://github.com/VeldaKiara">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=VeldaKiara&show_icons=true&hide_border=true" alt="Velda Kiara's GitHub stats" />
@@ -51,7 +63,7 @@ Python, Django, AI tools, DevOps & CI/CD pipelines — AI Engineer, Senior Softw
 
 <hr>
 
-### Affiliations
+## Affiliations
 
 <table border="0">
 <tr>
