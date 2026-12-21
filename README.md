@@ -12,7 +12,7 @@ Big on open source, community and all things purple. 💜 ✨ 🤖
 
 🌐 [My website](https://veldakiara.com/)  
 ✍️ [My blog](https://veldakiara.com/blog/)  
-🖋️ [Over Hot Chocolate](http://localhost:8000/over-hot-chocolate/)(My writings beyond code) 
+🖋️ [Over Hot Chocolate](http://localhost:8000/over-hot-chocolate/) (My writings beyond code)<br>
 📰 [The Storyteller's Byte Tales newsletter](https://newsletter.veldakiara.com/archive/)  
 
 📫 Fancy a chat? Say hello through my [contact form](https://veldakiara.com/#contact) or find me on [Mastodon](https://mastodon.social/@veldakiara) · [Bluesky](https://bsky.app/profile/veldakiara.bsky.social) · [LinkedIn](https://www.linkedin.com/in/veldakiara/) · [X](https://x.com/VeldaKiara).
