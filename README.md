@@ -48,11 +48,11 @@ Big on open source, community and all things purple. 💜 ✨ 🤖
 ## [Recent Newsletter Issues](https://newsletter.veldakiara.com/archive/)
 
 <!-- NEWSLETTER-LIST:START -->
+- [TSBT81:Before We Turn the Page on &#39;26](https://newsletter.veldakiara.com/archive/tsbt81before-we-turn-the-page-on-26/)
 - [TSBT80: An Engineer&#39;s Game of Chess](https://newsletter.veldakiara.com/archive/tsbt80-an-engineers-game-of-chess/)
 - [TSBT79: Threshold and Bytes](https://newsletter.veldakiara.com/archive/tsbt79-threshold-and-bytes/)
 - [TSBT78: Tech Bytes And Hogwarts](https://newsletter.veldakiara.com/archive/tsbt78-tech-bytes-and-hogwarts/)
 - [TSBT77: May Your Tokens Never Run Dry](https://newsletter.veldakiara.com/archive/tsbt77-may-your-tokens-never-run-dry/)
-- [TSBT76:Under the Hood, Between the Lines &amp; Out of the Loop](https://newsletter.veldakiara.com/archive/tsbt76under-the-hood-between-the-lines-out-of-the/)
 <!-- NEWSLETTER-LIST:END -->
 
 ## GitHub Stats
